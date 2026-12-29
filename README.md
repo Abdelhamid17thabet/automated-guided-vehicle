@@ -96,3 +96,9 @@ The vehicle measures 40 x 40 cm and weighs 3.2 kg.
 ## About this repository
 
 It describes the project and its results. The code is not included. The numbers come from my thesis.
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+This project is under the [MIT License](LICENSE).
