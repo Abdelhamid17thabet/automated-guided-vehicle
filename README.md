@@ -4,7 +4,7 @@ A small vehicle that finds its way by reading ArUco markers on the floor, stops 
 
 ![The vehicle driving along the markers, with the camera view in the corner](images/agv_run.gif)
 
-My bachelor thesis in Mechatronics Engineering at the German University in Cairo, 2024. The clip runs at three times the real speed. Full videos are on [my portfolio](https://abdelhamid17thabet.github.io/#automated-guided-vehicle-thesis).
+My bachelor thesis in Mechatronics Engineering at the German University in Cairo, 2024. The clip runs at four times the real speed. Full videos are on [my portfolio](https://abdelhamid17thabet.github.io/#automated-guided-vehicle-thesis).
 
 ## My part
 
@@ -63,9 +63,13 @@ The vehicle only needs to know when to stop, so I chose the infrared sensor. It 
 | Path with two turns | Completed |
 | Long path with two loading points and a home point | Completed, but the thesis notes that it still needed tuning |
 
-| Route test | Distance sensor test |
+**Straight path:** the camera follows a line of markers (twice the real speed).
+
+![The vehicle driving over a straight line of markers](images/straight_path.gif)
+
+| Route test | Obstacle test |
 |---|---|
-| ![Route test in the lab](images/route.jpg) | ![Distance sensor test](images/distance_sensor_test.jpg) |
+| ![Route test in the lab](images/route.jpg) | ![A person stepping in front of the vehicle](images/obstacle_test.jpg) |
 
 ## Hardware
 
@@ -91,4 +95,4 @@ The vehicle measures 40 x 40 cm and weighs 3.2 kg.
 
 ## About this repository
 
-It describes the project. The code is not included, because parts of it were written by other team members or started from other people's examples. The numbers come from my thesis.
+It describes the project and its results. The code is not included. The numbers come from my thesis.
